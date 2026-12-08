@@ -78,6 +78,7 @@ Terminal-native agents that edit your repo and run commands.
 | [OpenCode](https://github.com/anomalyco/opencode) | cli | cli | yes | MIT | 227,447 | yes | yes | free |
 | [Claude Code](https://github.com/anthropics/claude-code) | cli | cli | no | see repo | 155,973 | no | no | paid |
 | [OpenAI Codex CLI](https://github.com/openai/codex) | cli | cli | yes | Apache-2.0 | 135,612 | ? | partial | free |
+| [Fikra Code](https://github.com/Fikra-API/fikra-code) | cli | cli | yes | Apache-2.0 | 3 | no | yes | paid |
 | [Gemini CLI](https://github.com/google-gemini/gemini-cli) | cli | cli | yes | Apache-2.0 | 108,893 | no | no | freemium |
 | [Goose](https://github.com/aaif-goose/goose) | cli | cli | yes | Apache-2.0 | 56,706 | yes | yes | free |
 | [Aider](https://github.com/Aider-AI/aider) | cli | cli | yes | Apache-2.0 | 50,153 | yes | yes | free |
